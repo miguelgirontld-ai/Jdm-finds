@@ -1,0 +1,1965 @@
+{
+  "meta": {
+    "brand": "JDM Finds",
+    "catalog_title": "Catálogo de Navidad 2026",
+    "tagline": "100% comprado en USA · Original",
+    "cover_image": "images/REVISTA-portada.jpg",
+    "logo_image": "images/mascot.jpg",
+    "sections": [
+      {
+        "id": "B&BW",
+        "title": "Bath & Body Works",
+        "products": 11
+      },
+      {
+        "id": "Belleza",
+        "title": "Belleza y cuidado personal",
+        "products": 9
+      },
+      {
+        "id": "Moda",
+        "title": "Moda",
+        "products": 13
+      },
+      {
+        "id": "Hogar",
+        "title": "Hogar",
+        "products": 26
+      }
+    ],
+    "product_count": 59,
+    "whatsapp": {
+      "primary": {
+        "display": "+504 3171-4540",
+        "number": "50431714540",
+        "url": "https://wa.me/50431714540"
+      },
+      "secondary": {
+        "display": "+504 9714-2569",
+        "number": "50497142569",
+        "url": "https://wa.me/50497142569"
+      }
+    },
+    "order_message_template": "Hola, me interesa el código <CODE> del catálogo JDM Finds",
+    "payment": {
+      "methods": "Contado (efectivo) o transferencia BAC.",
+      "bank": "BAC",
+      "account_lempiras": "758734511",
+      "account_dollars": "758734781",
+      "holder": "INVERSIONES Y DISTRIBUCIONES GIRON ALMENDARES"
+    },
+    "how_to_order_and_pay": {
+      "title": "Cómo pedir y pagar",
+      "subtitle": "Fácil, por WhatsApp",
+      "steps": [
+        {
+          "step": 1,
+          "title": "Pedí por código",
+          "text": "Mandanos por WhatsApp el código del producto (por ejemplo BB-01) a cualquiera de estos números: +504 3171-4540 · +504 9714-2569"
+        },
+        {
+          "step": 2,
+          "title": "Apartado",
+          "text": "Te lo guardamos 24 horas con un anticipo."
+        },
+        {
+          "step": 3,
+          "title": "Pago",
+          "text": "Contado (efectivo) o transferencia BAC."
+        }
+      ],
+      "bank_block": {
+        "bank": "BAC",
+        "lempiras_label": "Cuenta en lempiras",
+        "lempiras": "758734511",
+        "dollars_label": "Cuenta en dólares",
+        "dollars": "758734781",
+        "holder_label": "Titular",
+        "holder": "INVERSIONES Y DISTRIBUCIONES GIRON ALMENDARES"
+      },
+      "note": "Precios en lempiras, sujetos a disponibilidad.",
+      "closing_line": "Escribinos el código, por ejemplo BB-01",
+      "thanks": "¡Gracias por comprarnos esta Navidad!",
+      "text": "Cómo pedir y pagar\nFácil, por WhatsApp\n\n1. Pedí por código\nMandanos por WhatsApp el código del producto (por ejemplo BB-01) a cualquiera de estos números:\n+504 3171-4540 · +504 9714-2569\n\n2. Apartado\nTe lo guardamos 24 horas con un anticipo.\n\n3. Pago\nContado (efectivo) o transferencia BAC.\n\nBAC\nCuenta en lempiras: 758734511\nCuenta en dólares: 758734781\nTitular: INVERSIONES Y DISTRIBUCIONES GIRON ALMENDARES\n\nPrecios en lempiras, sujetos a disponibilidad.\n\nEscribinos el código, por ejemplo BB-01\n¡Gracias por comprarnos esta Navidad!"
+    },
+    "footer": "Pedí por código · WhatsApp +504 3171-4540 · +504 9714-2569 · Precios en lempiras · sujetos a disponibilidad",
+    "currency": "HNL",
+    "price_format": "L 1,190",
+    "image_policy": "Fotos originales de Mikey, solo rotadas según EXIF y reducidas proporcionalmente (máx. 1200 px lado largo, JPEG q82). Nunca recortar.",
+    "source": "catalogo-definitivo/_work (revista.py + stock_actual.csv); mismos productos que salida_revista/JDM-Finds-Catalogo-Navidad-2026-REVISTA.pdf"
+  },
+  "products": [
+    {
+      "code": "BB-01",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Touch of Gold · Piezas sueltas",
+      "list_name": "Touch of Gold · Piezas sueltas",
+      "brand": "Bath & Body Works",
+      "description": "1 crema corporal + 1 splash · mismo aroma",
+      "price": 450,
+      "price_label": "L 450",
+      "currency": "HNL",
+      "status": "partial",
+      "units_available": 2,
+      "units_meaning": "piezas sueltas disponibles",
+      "stock_by_piece": {
+        "BB-01-C": 1,
+        "BB-01-S": 1
+      },
+      "combo": null,
+      "pieces": [
+        {
+          "code": "BB-01-C",
+          "label": "Crema corporal",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1
+        },
+        {
+          "code": "BB-01-S",
+          "label": "Splash",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1
+        }
+      ],
+      "pieces_title": "Piezas disponibles · precio por pieza",
+      "is_combo": false,
+      "images": [
+        "images/BB-01.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-01%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-01%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-01 del catálogo JDM Finds",
+      "notes": [
+        "La foto es la del trío anterior (1 crema + 2 splash); quedan piezas sueltas (1 crema + 1 splash). Mikey tomará foto nueva."
+      ]
+    },
+    {
+      "code": "BB-02",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Vanilla Cocoa Flurries · Dúo",
+      "list_name": "Vanilla Cocoa Flurries · Dúo",
+      "brand": "Bath & Body Works",
+      "description": "1 crema corporal 8 oz + 1 splash 8 oz · crema + splash del mismo aroma, listo para regalar",
+      "price": 850,
+      "price_label": "L 850",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-02-C": 1,
+        "BB-02-S": 1
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-02",
+        "label": "Vanilla Cocoa Flurries · Dúo",
+        "price": 850,
+        "price_label": "L 850",
+        "pieces_sum": 900,
+        "savings": 50,
+        "savings_text": "Si llevás el set completo, ahorrás L 50",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-02-C",
+          "label": "Crema",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        },
+        {
+          "code": "BB-02-S",
+          "label": "Splash",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-02.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-02%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-02%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-02 del catálogo JDM Finds"
+    },
+    {
+      "code": "BB-03",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "In the Stars · Dúo",
+      "list_name": "In the Stars · Dúo",
+      "brand": "Bath & Body Works",
+      "description": "1 crema corporal 8 oz + 1 splash 8 oz · crema + splash del mismo aroma, listo para regalar",
+      "price": 850,
+      "price_label": "L 850",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-03-C": 1,
+        "BB-03-S": 1
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-03",
+        "label": "In the Stars · Dúo",
+        "price": 850,
+        "price_label": "L 850",
+        "pieces_sum": 900,
+        "savings": 50,
+        "savings_text": "Si llevás el set completo, ahorrás L 50",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-03-C",
+          "label": "Crema",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        },
+        {
+          "code": "BB-03-S",
+          "label": "Splash",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-03.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-03%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-03%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-03 del catálogo JDM Finds"
+    },
+    {
+      "code": "BB-04",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Everyday Luxuries Pink Obsessed · Dúo",
+      "list_name": "Everyday Luxuries Pink Obsessed · Dúo",
+      "brand": "Bath & Body Works",
+      "description": "1 crema corporal 8 oz + 1 splash 8 oz · crema + splash del mismo aroma, listo para regalar",
+      "price": 850,
+      "price_label": "L 850",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-04-C": 1,
+        "BB-04-S": 1
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-04",
+        "label": "Everyday Luxuries Pink Obsessed · Dúo",
+        "price": 850,
+        "price_label": "L 850",
+        "pieces_sum": 900,
+        "savings": 50,
+        "savings_text": "Si llevás el set completo, ahorrás L 50",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-04-C",
+          "label": "Crema",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        },
+        {
+          "code": "BB-04-S",
+          "label": "Splash",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-04.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-04 del catálogo JDM Finds"
+    },
+    {
+      "code": "BB-05",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Everyday Luxuries Orchid Effect · Dúo",
+      "list_name": "Everyday Luxuries Orchid Effect · Dúo",
+      "brand": "Bath & Body Works",
+      "description": "1 crema corporal 8 oz + 1 splash 8 oz · crema + splash del mismo aroma, listo para regalar",
+      "price": 850,
+      "price_label": "L 850",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-05-C": 1,
+        "BB-05-S": 1
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-05",
+        "label": "Everyday Luxuries Orchid Effect · Dúo",
+        "price": 850,
+        "price_label": "L 850",
+        "pieces_sum": 900,
+        "savings": 50,
+        "savings_text": "Si llevás el set completo, ahorrás L 50",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-05-C",
+          "label": "Crema",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        },
+        {
+          "code": "BB-05-S",
+          "label": "Splash",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-05.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-05%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-05%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-05 del catálogo JDM Finds"
+    },
+    {
+      "code": "BB-06",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Everyday Luxuries Trace of Blue · Dúo",
+      "list_name": "Everyday Luxuries Trace of Blue · Dúo",
+      "brand": "Bath & Body Works",
+      "description": "1 crema corporal 8 oz + 1 splash 8 oz · crema + splash del mismo aroma, listo para regalar",
+      "price": 850,
+      "price_label": "L 850",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-06-C": 1,
+        "BB-06-S": 1
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-06",
+        "label": "Everyday Luxuries Trace of Blue · Dúo",
+        "price": 850,
+        "price_label": "L 850",
+        "pieces_sum": 900,
+        "savings": 50,
+        "savings_text": "Si llevás el set completo, ahorrás L 50",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-06-C",
+          "label": "Crema",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        },
+        {
+          "code": "BB-06-S",
+          "label": "Splash",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-06.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-06%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-06%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-06 del catálogo JDM Finds"
+    },
+    {
+      "code": "BB-08",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Snowflakes & Cashmere · Dúo",
+      "list_name": "Snowflakes & Cashmere · Dúo",
+      "brand": "Bath & Body Works",
+      "description": "1 crema corporal 8 oz + 1 splash 8 oz · crema + splash del mismo aroma, listo para regalar",
+      "price": 850,
+      "price_label": "L 850",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-08-C": 1,
+        "BB-08-S": 1
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-08",
+        "label": "Snowflakes & Cashmere · Dúo",
+        "price": 850,
+        "price_label": "L 850",
+        "pieces_sum": 900,
+        "savings": 50,
+        "savings_text": "Si llevás el set completo, ahorrás L 50",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-08-C",
+          "label": "Crema",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        },
+        {
+          "code": "BB-08-S",
+          "label": "Splash",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-08.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-08%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-08%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-08 del catálogo JDM Finds"
+    },
+    {
+      "code": "BB-11",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Japanese Cherry Blossom · Dúo",
+      "list_name": "Japanese Cherry Blossom · Dúo",
+      "brand": "Bath & Body Works",
+      "description": "1 crema corporal 8 oz + 1 splash 8 oz · crema + splash del mismo aroma, listo para regalar · precio por dúo · sujeto a disponibilidad",
+      "price": 850,
+      "price_label": "L 850",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 2,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-11-C": 2,
+        "BB-11-S": 2
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-11",
+        "label": "Japanese Cherry Blossom · Dúo",
+        "price": 850,
+        "price_label": "L 850",
+        "pieces_sum": 900,
+        "savings": 50,
+        "savings_text": "Si llevás el set completo, ahorrás L 50",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-11-C",
+          "label": "Crema",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 2,
+          "in_combo": 1
+        },
+        {
+          "code": "BB-11-S",
+          "label": "Splash",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 2,
+          "in_combo": 1
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-11.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-11%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-11%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-11 del catálogo JDM Finds"
+    },
+    {
+      "code": "BB-12",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Winter Candy Apple · Trío",
+      "list_name": "Winter Candy Apple · Trío",
+      "brand": "Bath & Body Works",
+      "description": "1 crema corporal 8 oz + 1 loción corporal 8 oz + 1 splash 8 oz · todo del mismo aroma, listo para regalar",
+      "price": 1190,
+      "price_label": "L 1,190",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-12-C": 1,
+        "BB-12-L": 1,
+        "BB-12-S": 1
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-12",
+        "label": "Winter Candy Apple · Trío",
+        "price": 1190,
+        "price_label": "L 1,190",
+        "pieces_sum": 1350,
+        "savings": 160,
+        "savings_text": "Si llevás el set completo, ahorrás L 160",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-12-C",
+          "label": "Crema",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        },
+        {
+          "code": "BB-12-L",
+          "label": "Loción",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        },
+        {
+          "code": "BB-12-S",
+          "label": "Splash",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 1,
+          "in_combo": 1
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-12.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-12%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-12%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-12 del catálogo JDM Finds"
+    },
+    {
+      "code": "BB-13",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Winter Candy Apple · Dúo de minis",
+      "list_name": "Winter Candy Apple · Dúo de minis",
+      "brand": "Bath & Body Works",
+      "description": "2 mini sprays desinfectantes de manos 1 oz · mismo aroma, listo para regalar",
+      "price": 320,
+      "price_label": "L 320",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-13-M": 2
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-13",
+        "label": "Winter Candy Apple · Dúo de minis",
+        "price": 320,
+        "price_label": "L 320",
+        "pieces_sum": 360,
+        "savings": 40,
+        "savings_text": "Si llevás el set completo, ahorrás L 40",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-13-M",
+          "label": "Mini spray · hay 2, c/u",
+          "price": 180,
+          "price_label": "L 180",
+          "available": 2,
+          "in_combo": 2
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-13.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-13%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-13%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-13 del catálogo JDM Finds"
+    },
+    {
+      "code": "BB-14",
+      "section": "B&BW",
+      "section_id": "BBW",
+      "name": "Eucalyptus Spearmint · Dúo de minis",
+      "list_name": "Eucalyptus Spearmint · Dúo de minis",
+      "brand": "Bath & Body Works",
+      "description": "2 mini sprays desinfectantes de manos 1 oz · mismo aroma, listo para regalar",
+      "price": 320,
+      "price_label": "L 320",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "BB-14-M": 2
+      },
+      "combo": {
+        "type": "set",
+        "code": "BB-14",
+        "label": "Eucalyptus Spearmint · Dúo de minis",
+        "price": 320,
+        "price_label": "L 320",
+        "pieces_sum": 360,
+        "savings": 40,
+        "savings_text": "Si llevás el set completo, ahorrás L 40",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "BB-14-M",
+          "label": "Mini spray · hay 2, c/u",
+          "price": 180,
+          "price_label": "L 180",
+          "available": 2,
+          "in_combo": 2
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/BB-14.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-14%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BB-14%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BB-14 del catálogo JDM Finds"
+    },
+    {
+      "code": "SET-04",
+      "section": "Belleza",
+      "section_id": "BEL",
+      "name": "Set Olaplex 3 piezas",
+      "list_name": "Set Olaplex 3 piezas",
+      "brand": "Olaplex",
+      "description": "2 champús Bond Maintenance No. 4 + acondicionador No. 5 Fine · 250 ml c/u",
+      "price": 1990,
+      "price_label": "L 1,990",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "combos completos disponibles",
+      "stock_by_piece": {
+        "SET-04-N4": 2,
+        "SET-04-N5": 1
+      },
+      "combo": {
+        "type": "set",
+        "code": "SET-04",
+        "label": "Set Olaplex 3 piezas",
+        "price": 1990,
+        "price_label": "L 1,990",
+        "pieces_sum": 2290,
+        "savings": 300,
+        "savings_text": "Si llevás el set completo, ahorrás L 300",
+        "title": "También por pieza"
+      },
+      "pieces": [
+        {
+          "code": "SET-04-N4",
+          "label": "Champú No. 4 · hay 2, c/u",
+          "price": 850,
+          "price_label": "L 850",
+          "available": 2,
+          "in_combo": 2
+        },
+        {
+          "code": "SET-04-N5",
+          "label": "Acondicionador No. 5",
+          "price": 590,
+          "price_label": "L 590",
+          "available": 1,
+          "in_combo": 1
+        }
+      ],
+      "is_combo": true,
+      "images": [
+        "images/SET-04.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20SET-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20SET-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código SET-04 del catálogo JDM Finds"
+    },
+    {
+      "code": "BEL-01",
+      "section": "Belleza",
+      "section_id": "BEL",
+      "name": "BLISS Sérum Glow Rush",
+      "list_name": "BLISS Sérum Glow Rush",
+      "brand": "Bliss",
+      "description": "Vitamina C + ferúlico · sérum iluminador",
+      "price": 390,
+      "price_label": "L 390",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/BEL-01.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-01%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-01%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BEL-01 del catálogo JDM Finds"
+    },
+    {
+      "code": "BEL-02",
+      "section": "Belleza",
+      "section_id": "BEL",
+      "name": "Sérum 24K Gold con colágeno",
+      "list_name": "Sérum 24K Gold con colágeno",
+      "brand": "Spalife",
+      "description": "Sérum facial",
+      "price": 320,
+      "price_label": "L 320",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/BEL-02.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-02%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-02%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BEL-02 del catálogo JDM Finds"
+    },
+    {
+      "code": "BEL-04",
+      "section": "Belleza",
+      "section_id": "BEL",
+      "name": "Sérum Radiance+ vitamina C 15%",
+      "list_name": "Sérum Radiance+ vitamina C 15%",
+      "brand": "No7",
+      "description": "25 ml",
+      "price": 490,
+      "price_label": "L 490",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/BEL-04.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BEL-04 del catálogo JDM Finds"
+    },
+    {
+      "code": "BEL-05",
+      "section": "Belleza",
+      "section_id": "BEL",
+      "name": "Vita C Serum dark spot care",
+      "list_name": "Vita C Serum dark spot care",
+      "brand": "Dearboo",
+      "description": "100 ml",
+      "price": 350,
+      "price_label": "L 350",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/BEL-05.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-05%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-05%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BEL-05 del catálogo JDM Finds"
+    },
+    {
+      "code": "BEL-06",
+      "section": "Belleza",
+      "section_id": "BEL",
+      "name": "Rice to Meet You milky serum",
+      "list_name": "Rice to Meet You milky serum",
+      "brand": "MIDHA",
+      "description": "Proteína de arroz · 50 ml",
+      "price": 420,
+      "price_label": "L 420",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/BEL-06.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-06%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-06%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BEL-06 del catálogo JDM Finds"
+    },
+    {
+      "code": "BEL-07",
+      "section": "Belleza",
+      "section_id": "BEL",
+      "name": "Ashwagandha 3,000 mg",
+      "list_name": "Ashwagandha 3,000 mg",
+      "brand": "Nature's Truth",
+      "description": "90 cápsulas",
+      "price": 390,
+      "price_label": "L 390",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/BEL-07.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-07%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-07%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BEL-07 del catálogo JDM Finds"
+    },
+    {
+      "code": "BEL-08",
+      "section": "Belleza",
+      "section_id": "BEL",
+      "name": "Cepillo de jabalí para rizos",
+      "list_name": "Cepillo de jabalí para rizos",
+      "brand": "Diane",
+      "description": "Curl definition",
+      "price": 130,
+      "price_label": "L 130",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/BEL-08.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-08%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-08%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BEL-08 del catálogo JDM Finds"
+    },
+    {
+      "code": "BEL-09",
+      "section": "Belleza",
+      "section_id": "BEL",
+      "name": "Cepillo para la ducha",
+      "list_name": "Cepillo para la ducha",
+      "brand": "Precision Beauty",
+      "description": "Shower Brush · rosado",
+      "price": 190,
+      "price_label": "L 190",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/BEL-09.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-09%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20BEL-09%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código BEL-09 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-01",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Bolso crossbody con tarjetero",
+      "list_name": "Bolso crossbody con tarjetero",
+      "brand": "Steve Madden",
+      "description": "Café · incluye tarjetero",
+      "price": 1750,
+      "price_label": "L 1,750",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-01.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-01%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-01%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-01 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-02",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Bolso de gamuza con pañuelo",
+      "list_name": "Bolso de gamuza con pañuelo",
+      "brand": "Anne Klein",
+      "description": "Coñac · con pañuelo",
+      "price": 1590,
+      "price_label": "L 1,590",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-02.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-02%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-02%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-02 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-03",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Bolso de gamuza",
+      "list_name": "Bolso de gamuza · Café claro · asa de cadena · BCBG Generation",
+      "brand": "BCBG Generation",
+      "description": "Café claro · asa de cadena",
+      "price": 1550,
+      "price_label": "L 1,550",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-03.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-03%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-03%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-03 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-04",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Bolso tote con borla",
+      "list_name": "Bolso tote con borla",
+      "brand": "SevenDays",
+      "description": "Negro · con borla",
+      "price": 1250,
+      "price_label": "L 1,250",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-04.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-04 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-05",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Pack 3 cinturones",
+      "list_name": "Pack 3 cinturones",
+      "brand": "Nine West",
+      "description": "2 negros y 1 café",
+      "price": 650,
+      "price_label": "L 650",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-05.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-05%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-05%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-05 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-06",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Pack 7 hipsters sin costuras",
+      "list_name": "Pack 7 hipsters sin costuras",
+      "brand": "Attributes",
+      "description": "Talla L",
+      "price": 850,
+      "price_label": "L 850",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-06.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-06%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-06%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-06 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-07",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Pack 5 panties no-show cheeky",
+      "list_name": "Pack 5 panties no-show cheeky",
+      "brand": "Danskin",
+      "description": "Talla S",
+      "price": 750,
+      "price_label": "L 750",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-07.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-07%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-07%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-07 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-08",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Pack 3 panties con encaje",
+      "list_name": "Pack 3 panties con encaje",
+      "brand": "Laura Ashley",
+      "description": "Talla L",
+      "price": 590,
+      "price_label": "L 590",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-08.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-08%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-08%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-08 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-09",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Pack 5 panties estampados",
+      "list_name": "Pack 5 panties estampados",
+      "brand": "Nine West",
+      "description": "Talla M",
+      "price": 690,
+      "price_label": "L 690",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-09.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-09%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-09%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-09 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-10",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Pack de panties",
+      "list_name": "Pack de panties · Talla M · Lucky Brand",
+      "brand": "Lucky Brand",
+      "description": "Talla M",
+      "price": 400,
+      "price_label": "L 400",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-10.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-10%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-10%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-10 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-11",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Pack 5 panties",
+      "list_name": "Pack 5 panties · Talla S · Yellowberry",
+      "brand": "Yellowberry",
+      "description": "Talla S",
+      "price": 490,
+      "price_label": "L 490",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-11.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-11%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-11%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-11 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-12",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Calcetines estampado venado",
+      "list_name": "Calcetines estampado venado",
+      "brand": "Wild Indigo",
+      "description": "Con volante · pack de 6 pares",
+      "price": 320,
+      "price_label": "L 320",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-12.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-12%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-12%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-12 del catálogo JDM Finds"
+    },
+    {
+      "code": "MOD-13",
+      "section": "Moda",
+      "section_id": "MOD",
+      "name": "Calcetines quarter crew con encaje",
+      "list_name": "Calcetines quarter crew con encaje",
+      "brand": "Wild Indigo",
+      "description": "Pack de 6 pares · talla de zapato 4-10",
+      "price": 320,
+      "price_label": "L 320",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/MOD-13.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-13%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20MOD-13%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código MOD-13 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-02",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Sábanas Oasis Cooling King",
+      "list_name": "Sábanas Oasis Cooling King",
+      "brand": "Bearpaw",
+      "description": "King · crema estampado",
+      "price": 1590,
+      "price_label": "L 1,590",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-02.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-02%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-02%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-02 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-03",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Juego de sábanas Queen",
+      "list_name": "Juego de sábanas Queen · verde oscuro · Rachel Ashwell",
+      "brand": "Rachel Ashwell",
+      "description": "Queen · verde oscuro",
+      "price": 1950,
+      "price_label": "L 1,950",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-03.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-03%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-03%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-03 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-04",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Juego de sábanas Queen",
+      "list_name": "Juego de sábanas Queen · cuadros verdes · Brooks Brothers",
+      "brand": "Brooks Brothers",
+      "description": "Queen · cuadros verdes",
+      "price": 1750,
+      "price_label": "L 1,750",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-04.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-04%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-04 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-05",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Perfect Sleeper Elite Queen",
+      "list_name": "Perfect Sleeper Elite Queen",
+      "brand": "Serta",
+      "description": "Queen · gris oscuro · + 2 fundas extra · precio por juego · sujeto a disponibilidad",
+      "price": 1090,
+      "price_label": "L 1,090",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 2,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-05.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-05%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-05%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-05 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-06",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Juego de sábanas Queen",
+      "list_name": "Juego de sábanas Queen · crema estampado · Cynthia Rowley",
+      "brand": "Cynthia Rowley",
+      "description": "Queen · crema estampado",
+      "price": 990,
+      "price_label": "L 990",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-06.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-06%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-06%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-06 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-07",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Juego de sábanas Full",
+      "list_name": "Juego de sábanas Full · 4 piezas · beige con hojas · Buffalo David Bitton",
+      "brand": "Buffalo David Bitton",
+      "description": "Full · 4 piezas · beige con hojas",
+      "price": 890,
+      "price_label": "L 890",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-07.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-07%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-07%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-07 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-08",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Juego de sábanas Twin",
+      "list_name": "Juego de sábanas Twin · gris verdoso · The Soft Loft",
+      "brand": "The Soft Loft",
+      "description": "Twin · gris verdoso",
+      "price": 630,
+      "price_label": "L 630",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-08.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-08%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-08%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-08 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-09",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Juego de sábanas Twin",
+      "list_name": "Juego de sábanas Twin · beige claro · Buffalo David Bitton",
+      "brand": "Buffalo David Bitton",
+      "description": "Twin · beige claro",
+      "price": 560,
+      "price_label": "L 560",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-09.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-09%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-09%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-09 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-10",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Juego de sábanas Twin XL",
+      "list_name": "Juego de sábanas Twin XL · verde · London Kaye",
+      "brand": "London Kaye",
+      "description": "Twin XL · verde",
+      "price": 560,
+      "price_label": "L 560",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-10.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-10%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-10%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-10 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-11",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Toalla floreada",
+      "list_name": "Toalla floreada",
+      "brand": null,
+      "description": "Blanca con flores y mariposas · precio por toalla · sujeto a disponibilidad",
+      "price": 450,
+      "price_label": "L 450",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 5,
+      "units_meaning": "toallas disponibles",
+      "stock_by_piece": null,
+      "combo": {
+        "type": "par",
+        "code": "HOG-11-PAR",
+        "label": "Par de toallas (2)",
+        "price": 820,
+        "price_label": "L 820",
+        "pieces_sum": 900,
+        "savings": 80,
+        "savings_text": "Si llevás el par, ahorrás L 80",
+        "title": "También por par"
+      },
+      "pieces": [
+        {
+          "code": "HOG-11",
+          "label": "Toalla (1)",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 5
+        }
+      ],
+      "is_combo": false,
+      "images": [
+        "images/HOG-11.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-11%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-11%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-11 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-12",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Toalla café",
+      "list_name": "Toalla café",
+      "brand": null,
+      "description": "Precio por toalla · sujeto a disponibilidad",
+      "price": 450,
+      "price_label": "L 450",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 2,
+      "units_meaning": "toallas disponibles",
+      "stock_by_piece": null,
+      "combo": {
+        "type": "par",
+        "code": "HOG-12-PAR",
+        "label": "Par de toallas (2)",
+        "price": 820,
+        "price_label": "L 820",
+        "pieces_sum": 900,
+        "savings": 80,
+        "savings_text": "Si llevás el par, ahorrás L 80",
+        "title": "También por par"
+      },
+      "pieces": [
+        {
+          "code": "HOG-12",
+          "label": "Toalla (1)",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 2
+        }
+      ],
+      "is_combo": false,
+      "images": [
+        "images/HOG-12.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-12%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-12%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-12 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-13",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Toalla verde",
+      "list_name": "Toalla verde",
+      "brand": null,
+      "description": "Precio por toalla · sujeto a disponibilidad",
+      "price": 450,
+      "price_label": "L 450",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 2,
+      "units_meaning": "toallas disponibles",
+      "stock_by_piece": null,
+      "combo": {
+        "type": "par",
+        "code": "HOG-13-PAR",
+        "label": "Par de toallas (2)",
+        "price": 820,
+        "price_label": "L 820",
+        "pieces_sum": 900,
+        "savings": 80,
+        "savings_text": "Si llevás el par, ahorrás L 80",
+        "title": "También por par"
+      },
+      "pieces": [
+        {
+          "code": "HOG-13",
+          "label": "Toalla (1)",
+          "price": 450,
+          "price_label": "L 450",
+          "available": 2
+        }
+      ],
+      "is_combo": false,
+      "images": [
+        "images/HOG-13.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-13%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-13%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-13 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-14",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Cortina de baño de tela",
+      "list_name": "Cortina de baño de tela",
+      "brand": "AVA",
+      "description": "70 × 72 in · floral",
+      "price": 850,
+      "price_label": "L 850",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-14.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-14%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-14%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-14 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-15",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Cortina / forro de tela",
+      "list_name": "Cortina / forro de tela",
+      "brand": "Rachel Zoe",
+      "description": "72 × 72 in · blanco",
+      "price": 390,
+      "price_label": "L 390",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-15.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-15%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-15%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-15 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-16",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Forro de cortina PEVA",
+      "list_name": "Forro de cortina PEVA",
+      "brand": "BINO",
+      "description": "70 × 72 in",
+      "price": 300,
+      "price_label": "L 300",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-16.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-16%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-16%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-16 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-17",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Forro de cortina de baño",
+      "list_name": "Forro de cortina de baño",
+      "brand": "Eco Basics",
+      "description": "72 × 72 in",
+      "price": 260,
+      "price_label": "L 260",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-17.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-17%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-17%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-17 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-18",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Set 12 cubiertos",
+      "list_name": "Set 12 cubiertos",
+      "brand": "Farberware",
+      "description": "6 cucharas y 6 tenedores · precio por set · sujeto a disponibilidad",
+      "price": 590,
+      "price_label": "L 590",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-18.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-18%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-18%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-18 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-19",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Espumador de leche eléctrico",
+      "list_name": "Espumador de leche eléctrico",
+      "brand": "Craftd",
+      "description": "Con batidor",
+      "price": 290,
+      "price_label": "L 290",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-19.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-19%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-19%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-19 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-20",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Vela Home Sweet Home",
+      "list_name": "Vela Home Sweet Home",
+      "brand": "Yankee Candle",
+      "description": "Tarro grande",
+      "price": 1290,
+      "price_label": "L 1,290",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-20.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-20%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-20%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-20 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-21",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Vela Christmas Eve",
+      "list_name": "Vela Christmas Eve",
+      "brand": "Yankee Candle",
+      "description": "Tarro grande",
+      "price": 1290,
+      "price_label": "L 1,290",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-21.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-21%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-21%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-21 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-22",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Vela Black Cherry",
+      "list_name": "Vela Black Cherry",
+      "brand": "Yankee Candle",
+      "description": "Tarro grande",
+      "price": 1290,
+      "price_label": "L 1,290",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-22.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-22%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-22%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-22 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-23",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Vela Sicilian Lemon",
+      "list_name": "Vela Sicilian Lemon",
+      "brand": "Yankee Candle",
+      "description": "Tarro grande",
+      "price": 1290,
+      "price_label": "L 1,290",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-23.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-23%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-23%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-23 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-24",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Pedestal portavelas dorado",
+      "list_name": "Pedestal portavelas dorado",
+      "brand": "Yankee Candle",
+      "description": "Para vela de tarro grande",
+      "price": 750,
+      "price_label": "L 750",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-24.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-24%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-24%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-24 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-25",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Juego de sábanas Full",
+      "list_name": "Juego de sábanas Full · 4 piezas · blanco con hojas grises · Buffalo David Bitton",
+      "brand": "Buffalo David Bitton",
+      "description": "Full · 4 piezas · blanco con hojas grises",
+      "price": 890,
+      "price_label": "L 890",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-25.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-25%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-25%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-25 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-28",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Cuadro Coffee & Jesus",
+      "list_name": "Cuadro Coffee & Jesus",
+      "brand": null,
+      "description": "«All I need today is a little bit of Coffee and a whole lot of Jesus» · enmarcado",
+      "price": 790,
+      "price_label": "L 790",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-28.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-28%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-28%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-28 del catálogo JDM Finds"
+    },
+    {
+      "code": "HOG-29",
+      "section": "Hogar",
+      "section_id": "HOG",
+      "name": "Cuadro paisaje en relieve",
+      "list_name": "Cuadro paisaje en relieve",
+      "brand": "Empty Spaces",
+      "description": "Árboles en relieve · marco dorado",
+      "price": 950,
+      "price_label": "L 950",
+      "currency": "HNL",
+      "status": "full",
+      "units_available": 1,
+      "units_meaning": "unidades disponibles",
+      "stock_by_piece": null,
+      "combo": null,
+      "pieces": [],
+      "is_combo": false,
+      "images": [
+        "images/HOG-29.jpg"
+      ],
+      "whatsapp_order_url": "https://wa.me/50431714540?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-29%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "whatsapp_order_url_alt": "https://wa.me/50497142569?text=Hola%2C%20me%20interesa%20el%20c%C3%B3digo%20HOG-29%20del%20cat%C3%A1logo%20JDM%20Finds",
+      "order_message": "Hola, me interesa el código HOG-29 del catálogo JDM Finds"
+    }
+  ]
+}
